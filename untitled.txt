@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biodata Diri</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+        body{background:#f0f2f5;display:flex;justify-content:center;min-height:100vh;padding:15px}
+        .kartu{background:#fff;width:100%;max-width:400px;border-radius:20px;box-shadow:0 10px 30px rgba(0,0,0,0.1);overflow:hidden}
+        .header{height:130px;background:linear-gradient(135deg,#667eea,#764ba2);position:relative}
+        .foto{width:120px;height:120px;border-radius:50%;border:4px solid #fff;object-fit:cover;position:absolute;left:50%;bottom:-60px;transform:translateX(-50%);background:#ddd}
+        .konten{padding:70px 20px 25px;text-align:center}
+        .nama{font-size:24px;font-weight:700;color:#333;margin-bottom:5px}
+        .role{font-size:14px;color:#667eea;font-weight:600;margin-bottom:20px;text-transform:uppercase;letter-spacing:1px}
+        .info-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:20px;text-align:left}
+        .kotak{background:#f9f9f9;padding:12px;border-radius:10px}
+        .label{font-size:11px;color:#888;font-weight:600;margin-bottom:3px}
+        .isi{font-size:13px;color:#333}
+        .skill-section{margin-top:15px;text-align:left}
+        .skill-judul{font-size:16px;font-weight:600;color:#333;margin-bottom:12px;text-align:center}
+        .bar{margin-bottom:10px}
+        .nama-skill{font-size:12px;color:#555;margin-bottom:4px}
+        .bg-skill{width:100%;height:7px;background:#eee;border-radius:10px}
+        .isi-skill{height:100%;background:#667eea;border-radius:10px}
+        .tombol{display:inline-block;margin-top:15px;padding:10px 25px;background:#667eea;color:#fff;text-decoration:none;border-radius:50px;font-weight:600;font-size:14px}
+        footer{margin-top:20px;font-size:11px;color:#aaa;border-top:1px solid #eee;padding-top:15px}
+    </style>
+</head>
+<body>
+
+<div class="kartu">
+    <div class="header">
+        <!-- GANTI LINK FOTO DIBAWAH INI -->
+        <img src="https://ui-avatars.com/api/?name=Anda&background=random&color=fff" alt="Foto" class="foto">
+    </div>
+    
+    <div class="konten">
+        <!-- DATA DIRI -->
+        <h1 class="nama">NAMA ANDA</h1>
+        <p class="role">Mahasiswa / Pekerjaan</p>
+
+        <!-- INFORMASI -->
+        <div class="info-grid">
+            <div class="kotak">
+                <div class="label">TTL</div>
+                <div class="isi">Kota, 01 Jan 2000</div>
+            </div>
+            <div class="kotak">
+                <div class="label">Jenis Kelamin</div>
+                <div class="isi">Laki-Laki</div>
+            </div>
+            <div class="kotak">
+                <div class="label">Agama</div>
+                <div class="isi">Islam</div>
+            </div>
+            <div class="kotak">
+                <div class="label">Status</div>
+                <div class="isi">Belum Menikah</div>
+            </div>
+            <div class="kotak">
+                <div class="label">Alamat</div>
+                <div class="isi">Jl. Contoh No.123</div>
+            </div>
+            <div class="kotak">
+                <div class="label">HP/WA</div>
+                <div class="isi">+628123456789</div>
+            </div>
+        </div>
+
+        <!-- PENDIDIKAN -->
+        <div class="info-grid">
+            <div class="kotak" style="background:#f0f4ff">
+                <div class="label">Universitas</div>
+                <div class="isi">Nama Univ Anda</div>
+            </div>
+            <div class="kotak" style="background:#f0f4ff">
+                <div class="label">SMA</div>
+                <div class="isi">Nama SMA Anda</div>
+            </div>
+        </div>
+
+        <!-- SKILL -->
+        <div class="skill-section">
+            <div class="skill-judul">Keahlian</div>
+            <div class="bar">
+                <div class="nama-skill">Ms. Office (70%)</div>
+                <div class="bg-skill"><div class="isi-skill" style="width:70%"></div></div>
+            </div>
+            <div class="bar">
+                <div class="nama-skill">Design (85%)</div>
+                <div class="bg-skill"><div class="isi-skill" style="width:85%"></div></div>
+            </div>
+            <div class="bar">
+                <div class="nama-skill">Bahasa Inggris (60%)</div>
+                <div class="bg-skill"><div class="isi-skill" style="width:60%"></div></div>
+            </div>
+        </div>
+
+        <a href="https://wa.me/628123456789" class="tombol">Hubungi Saya</a>
+
+        <footer>&copy; 2023 Biodata Saya</footer>
+    </div>
+</div>
+
+</body>
+</html>
